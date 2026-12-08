@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "open_trades": [
     {
       "symbol": "ITC.NS",
@@ -38,51 +38,14 @@
       "trail_active": false
     }
   ],
-  "closed_today": [
-    {
-      "symbol": "AXISBANK.NS",
-      "bucket": "swing",
-      "side": "BUY",
-      "qty": 5,
-      "entry_price": 1400.0,
-      "sl": 1442.37,
-      "target": 1537.14,
-      "order_id": null,
-      "opened_at": "2026-12-02 11:30:33",
-      "status": "CLOSED_SL",
-      "closed_at": "2026-12-08 20:29:27",
-      "exit_price": 1427.0,
-      "realised_pnl": 124.4,
-      "peak_price": 1454.0,
-      "initial_sl": 1336.84,
-      "trail_active": true
-    }
-  ],
-  "realised_pnl": 124.4,
+  "closed_today": [],
+  "realised_pnl": 0.0,
   "halted": false,
   "halted_reason": "",
   "cumulative_pnl": -4710.12,
   "cumulative_wins": 231,
   "cumulative_losses": 315,
   "history": [
-    {
-      "symbol": "MOTHERSON.NS",
-      "bucket": "intraday",
-      "side": "BUY",
-      "qty": 92,
-      "entry_price": 130.52,
-      "sl": 127.84,
-      "target": 132.49,
-      "order_id": null,
-      "opened_at": "2026-05-15 12:20:16",
-      "status": "CLOSED_EOD",
-      "closed_at": "2026-05-15 17:30:05",
-      "exit_price": 129.92,
-      "realised_pnl": -73.17,
-      "peak_price": 130.52,
-      "initial_sl": 127.84,
-      "trail_active": false
-    },
     {
       "symbol": "ADANIPORTS.NS",
       "bucket": "intraday",
@@ -9064,6 +9027,24 @@
       "peak_price": 2207.0,
       "initial_sl": 2140.46,
       "trail_active": false
+    },
+    {
+      "symbol": "AXISBANK.NS",
+      "bucket": "swing",
+      "side": "BUY",
+      "qty": 5,
+      "entry_price": 1400.0,
+      "sl": 1442.37,
+      "target": 1537.14,
+      "order_id": null,
+      "opened_at": "2026-12-02 11:30:33",
+      "status": "CLOSED_SL",
+      "closed_at": "2026-12-08 20:29:27",
+      "exit_price": 1427.0,
+      "realised_pnl": 124.4,
+      "peak_price": 1454.0,
+      "initial_sl": 1336.84,
+      "trail_active": true
     }
   ]
 }
