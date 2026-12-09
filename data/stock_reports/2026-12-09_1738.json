@@ -1,0 +1,2254 @@
+{
+  "generated_at": "2026-12-09T17:38:19",
+  "buckets": {
+    "intraday": [
+      {
+        "symbol": "KPITTECH.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 588.0,
+        "tech": {
+          "price": 588.0,
+          "chg_1d_pct": 5.802968960863697,
+          "chg_5d_pct": 14.064015518913674,
+          "chg_1m_pct": 8.798221245067461,
+          "chg_3m_pct": 0.0,
+          "ema20": 535.028191799522,
+          "ema50": 537.9088092080724,
+          "ema200": 576.3353193979415,
+          "rsi14": 69.50884186853436,
+          "macd": 4.9457643464310195,
+          "macd_sig": -0.6501360259175315,
+          "macd_hist": 5.5959003723485505,
+          "atr14": 20.753157680383616,
+          "atr_pct": 3.529448585099254,
+          "bb_low": 493.6413844133083,
+          "bb_high": 572.1886174177464,
+          "vol_ratio": 4.796882328566779,
+          "trend_up": false
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [],
+        "sr": {
+          "support": 514.4,
+          "resistance": 617.4,
+          "support_strength": 2,
+          "resistance_strength": 0,
+          "pivot_p": 547.83,
+          "pivot_r1": 563.67,
+          "pivot_s1": 539.92
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 80,
+          "score": 3.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is below its 50-day average (weak trend)",
+            "Momentum turning positive (MACD)",
+            "Trading volume is 4.8\u00d7 the usual \u2014 strong interest",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 63.5,
+        "bucket_score": 150.0,
+        "levels": {
+          "entry": 588.0,
+          "sl": 567.25,
+          "target": 616.17,
+          "support": 514.4,
+          "resistance": 617.4,
+          "expected_profit_pct": 4.79,
+          "risk_pct": 3.53,
+          "rr": 1.36,
+          "est_hold_days": 0,
+          "hold_hint": "Same trading day \u2014 exit by 3:20 PM",
+          "buy_window": "After 09:30 IST on dip to entry \u2014 avoid first 15-min chaos",
+          "forecast_1d": [
+            567.25,
+            608.75
+          ],
+          "forecast_3d": [
+            552.72,
+            623.28
+          ],
+          "forecast_5d": [
+            542.34,
+            633.66
+          ]
+        }
+      },
+      {
+        "symbol": "NAUKRI.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 1300.0,
+        "tech": {
+          "price": 1300.0,
+          "chg_1d_pct": 6.784949394566753,
+          "chg_5d_pct": 9.289617486338809,
+          "chg_1m_pct": 9.069550580727558,
+          "chg_3m_pct": -3.2522105201956086,
+          "ema20": 1211.8912698312422,
+          "ema50": 1212.7745834979141,
+          "ema200": 1203.76071554517,
+          "rsi14": 66.16271600196056,
+          "macd": 9.907227853184622,
+          "macd_sig": 0.4077472603636054,
+          "macd_hist": 9.499480592821017,
+          "atr14": 39.037289493710176,
+          "atr_pct": 3.0028684225930906,
+          "bb_low": 1135.5601921808607,
+          "bb_high": 1264.9198004949208,
+          "vol_ratio": 3.116771780323737,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [
+          "Bullish Engulfing"
+        ],
+        "sr": {
+          "support": 1242.8,
+          "resistance": 1322.7,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 1219.33,
+          "pivot_r1": 1231.07,
+          "pivot_s1": 1205.67
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 7.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Trading volume is 3.1\u00d7 the usual \u2014 strong interest",
+            "Candle pattern suggests buyers in control",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 70.2,
+        "bucket_score": 150.0,
+        "levels": {
+          "entry": 1300.0,
+          "sl": 1260.96,
+          "target": 1320.05,
+          "support": 1242.8,
+          "resistance": 1322.7,
+          "expected_profit_pct": 1.54,
+          "risk_pct": 3.0,
+          "rr": 0.51,
+          "est_hold_days": 0,
+          "hold_hint": "Same trading day \u2014 exit by 3:20 PM",
+          "buy_window": "After 09:30 IST on dip to entry \u2014 avoid first 15-min chaos",
+          "forecast_1d": [
+            1260.96,
+            1339.04
+          ],
+          "forecast_3d": [
+            1233.64,
+            1366.36
+          ],
+          "forecast_5d": [
+            1214.12,
+            1385.88
+          ]
+        }
+      },
+      {
+        "symbol": "TATAELXSI.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 4180.0,
+        "tech": {
+          "price": 4180.0,
+          "chg_1d_pct": 6.442577030812324,
+          "chg_5d_pct": 8.996088657105616,
+          "chg_1m_pct": 8.430609597924764,
+          "chg_3m_pct": 15.821557218065951,
+          "ema20": 3866.7628037063673,
+          "ema50": 3748.8318866277455,
+          "ema200": 3670.7992040240574,
+          "rsi14": 66.06019636438324,
+          "macd": 80.5622700238091,
+          "macd_sig": 62.18968949644342,
+          "macd_hist": 18.372580527365685,
+          "atr14": 146.11267709233567,
+          "atr_pct": 3.495518590725734,
+          "bb_low": 3615.186863787806,
+          "bb_high": 4083.783106915319,
+          "vol_ratio": 3.842947311413667,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [
+          "Strong Bullish candle"
+        ],
+        "sr": {
+          "support": 3740.0,
+          "resistance": 4389.0,
+          "support_strength": 1,
+          "resistance_strength": 0,
+          "pivot_p": 3961.67,
+          "pivot_r1": 4035.33,
+          "pivot_s1": 3853.33
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 7.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Trading volume is 3.8\u00d7 the usual \u2014 strong interest",
+            "Candle pattern suggests buyers in control",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 70.2,
+        "bucket_score": 150.0,
+        "levels": {
+          "entry": 4180.0,
+          "sl": 4033.89,
+          "target": 4380.22,
+          "support": 3740.0,
+          "resistance": 4389.0,
+          "expected_profit_pct": 4.79,
+          "risk_pct": 3.5,
+          "rr": 1.37,
+          "est_hold_days": 0,
+          "hold_hint": "Same trading day \u2014 exit by 3:20 PM",
+          "buy_window": "After 09:30 IST on dip to entry \u2014 avoid first 15-min chaos",
+          "forecast_1d": [
+            4033.89,
+            4326.11
+          ],
+          "forecast_3d": [
+            3931.61,
+            4428.39
+          ],
+          "forecast_5d": [
+            3858.55,
+            4501.45
+          ]
+        }
+      },
+      {
+        "symbol": "HCLTECH.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 1604.5999755859375,
+        "tech": {
+          "price": 1604.5999755859375,
+          "chg_1d_pct": 3.1897090408963047,
+          "chg_5d_pct": 15.025087855622754,
+          "chg_1m_pct": 11.430553860134541,
+          "chg_3m_pct": 20.510700381970516,
+          "ema20": 1439.5629445415568,
+          "ema50": 1385.714351322428,
+          "ema200": 1291.0293646918403,
+          "rsi14": 73.0671608022462,
+          "macd": 41.60308452752338,
+          "macd_sig": 23.233196947536733,
+          "macd_hist": 18.369887579986646,
+          "atr14": 48.63471745277195,
+          "atr_pct": 3.0309558888664725,
+          "bb_low": 1271.0554013242386,
+          "bb_high": 1559.4846011171676,
+          "vol_ratio": 2.1389560620972206,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 1,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": [
+            "Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950; HCLTech jumps 3%, Adani Ent drops 2%"
+          ]
+        },
+        "patterns": [],
+        "sr": {
+          "support": 1369.2,
+          "resistance": 1684.83,
+          "support_strength": 2,
+          "resistance_strength": 0,
+          "pivot_p": 1533.0,
+          "pivot_r1": 1580.8,
+          "pivot_s1": 1507.2
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 90,
+          "score": 4.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Overbought \u2014 likely short-term pullback",
+            "Trading volume is 2.1\u00d7 the usual \u2014 strong interest",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 61.2,
+        "bucket_score": 144.6,
+        "levels": {
+          "entry": 1604.6,
+          "sl": 1555.97,
+          "target": 1681.46,
+          "support": 1369.2,
+          "resistance": 1684.83,
+          "expected_profit_pct": 4.79,
+          "risk_pct": 3.03,
+          "rr": 1.58,
+          "est_hold_days": 0,
+          "hold_hint": "Same trading day \u2014 exit by 3:20 PM",
+          "buy_window": "After 09:30 IST on dip to entry \u2014 avoid first 15-min chaos",
+          "forecast_1d": [
+            1555.97,
+            1653.23
+          ],
+          "forecast_3d": [
+            1521.92,
+            1687.28
+          ],
+          "forecast_5d": [
+            1497.6,
+            1711.6
+          ]
+        }
+      },
+      {
+        "symbol": "DMART.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 3585.0,
+        "tech": {
+          "price": 3585.0,
+          "chg_1d_pct": 2.6338391067850075,
+          "chg_5d_pct": 0.8438818565400741,
+          "chg_1m_pct": 4.671532846715332,
+          "chg_3m_pct": -5.989403372129242,
+          "ema20": 3512.2254222528795,
+          "ema50": 3526.5842949009384,
+          "ema200": 3774.265867203001,
+          "rsi14": 57.251283444937194,
+          "macd": 32.73060094974335,
+          "macd_sig": 29.9400743971585,
+          "macd_hist": 2.790526552584847,
+          "atr14": 82.88787846678147,
+          "atr_pct": 2.312074713159874,
+          "bb_low": 3394.6808378330193,
+          "bb_high": 3635.8391816982307,
+          "vol_ratio": 2.4630067825290927,
+          "trend_up": false
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [
+          "Bullish Engulfing"
+        ],
+        "sr": {
+          "support": 3427.0,
+          "resistance": 3619.0,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 3504.73,
+          "pivot_r1": 3529.37,
+          "pivot_s1": 3468.37
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 90,
+          "score": 4.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is below its 50-day average (weak trend)",
+            "Momentum turning positive (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "Trading volume is 2.5\u00d7 the usual \u2014 strong interest",
+            "Candle pattern suggests buyers in control",
+            "Price near resistance \u20b93619.00 \u2014 may struggle to break above"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 61.2,
+        "bucket_score": 142.6,
+        "levels": {
+          "entry": 3585.0,
+          "sl": 3502.11,
+          "target": 3611.76,
+          "support": 3427.0,
+          "resistance": 3619.0,
+          "expected_profit_pct": 0.75,
+          "risk_pct": 2.31,
+          "rr": 0.32,
+          "est_hold_days": 0,
+          "hold_hint": "Same trading day \u2014 exit by 3:20 PM",
+          "buy_window": "After 09:30 IST on dip to entry \u2014 avoid first 15-min chaos",
+          "forecast_1d": [
+            3502.11,
+            3667.89
+          ],
+          "forecast_3d": [
+            3444.09,
+            3725.91
+          ],
+          "forecast_5d": [
+            3402.65,
+            3767.35
+          ]
+        }
+      }
+    ],
+    "swing": [
+      {
+        "symbol": "MOTHERSON.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 169.8000030517578,
+        "tech": {
+          "price": 169.8000030517578,
+          "chg_1d_pct": 2.9090927586411075,
+          "chg_5d_pct": 1.373136150303167,
+          "chg_1m_pct": 7.095553316594705,
+          "chg_3m_pct": 3.9804040897291504,
+          "ema20": 165.27809476327704,
+          "ema50": 162.86050970623998,
+          "ema200": 157.4405556330605,
+          "rsi14": 55.83306764244394,
+          "macd": 1.5907054395256068,
+          "macd_sig": 1.5513002000384382,
+          "macd_hist": 0.039405239487168675,
+          "atr14": 5.644207190452438,
+          "atr_pct": 3.324032443469386,
+          "bb_low": 159.21077960579328,
+          "bb_high": 172.1892203942067,
+          "vol_ratio": 1.205465871341069,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [
+          "Bullish Engulfing"
+        ],
+        "sr": {
+          "support": 160.96,
+          "resistance": 172.93,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 165.58,
+          "pivot_r1": 166.95,
+          "pivot_s1": 163.62
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 7.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "Candle pattern suggests buyers in control",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 68.0,
+        "bucket_score": 95.9,
+        "levels": {
+          "entry": 169.8,
+          "sl": 160.16,
+          "target": 192.38,
+          "support": 160.96,
+          "resistance": 172.93,
+          "expected_profit_pct": 13.3,
+          "risk_pct": 5.68,
+          "rr": 2.34,
+          "est_hold_days": 7,
+          "hold_hint": "~7 trading days (max 15)",
+          "buy_window": "Stagger: 50% now, 50% on pullback toward support",
+          "forecast_1d": [
+            164.16,
+            175.44
+          ],
+          "forecast_3d": [
+            160.2,
+            179.4
+          ],
+          "forecast_5d": [
+            157.38,
+            182.22
+          ]
+        }
+      },
+      {
+        "symbol": "TORNTPHARM.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 5030.0,
+        "tech": {
+          "price": 5030.0,
+          "chg_1d_pct": 2.131979695431463,
+          "chg_5d_pct": -0.8866995073891659,
+          "chg_1m_pct": 5.894736842105264,
+          "chg_3m_pct": 0.35913806863527853,
+          "ema20": 4909.702854080232,
+          "ema50": 4828.040807757713,
+          "ema200": 4810.229372054811,
+          "rsi14": 60.43719629093932,
+          "macd": 87.07130877012514,
+          "macd_sig": 80.0760771585618,
+          "macd_hist": 6.995231611563341,
+          "atr14": 108.34087081101818,
+          "atr_pct": 2.1538940519089103,
+          "bb_low": 4504.414232136413,
+          "bb_high": 5244.315845988586,
+          "vol_ratio": 0.7406669931302927,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [],
+        "sr": {
+          "support": 4755.5,
+          "resistance": 5176.6,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 4953.33,
+          "pivot_r1": 4981.67,
+          "pivot_s1": 4896.67
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 6.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 68.0,
+        "bucket_score": 95.6,
+        "levels": {
+          "entry": 5030.0,
+          "sl": 4834.99,
+          "target": 5463.36,
+          "support": 4755.5,
+          "resistance": 5176.6,
+          "expected_profit_pct": 8.62,
+          "risk_pct": 3.88,
+          "rr": 2.22,
+          "est_hold_days": 7,
+          "hold_hint": "~7 trading days (max 15)",
+          "buy_window": "Stagger: 50% now, 50% on pullback toward support",
+          "forecast_1d": [
+            4921.66,
+            5138.34
+          ],
+          "forecast_3d": [
+            4845.82,
+            5214.18
+          ],
+          "forecast_5d": [
+            4791.65,
+            5268.35
+          ]
+        }
+      },
+      {
+        "symbol": "PERSISTENT.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 6425.0,
+        "tech": {
+          "price": 6425.0,
+          "chg_1d_pct": 0.0,
+          "chg_5d_pct": 3.9139576257480213,
+          "chg_1m_pct": 6.136945568679275,
+          "chg_3m_pct": 12.917398945518443,
+          "ema20": 6191.188707002815,
+          "ema50": 5971.720893472495,
+          "ema200": 5515.896027095734,
+          "rsi14": 63.46725969681621,
+          "macd": 127.49518400722081,
+          "macd_sig": 114.9893894860988,
+          "macd_hist": 12.505794521122013,
+          "atr14": 179.59075985758156,
+          "atr_pct": 2.7951869238534095,
+          "bb_low": 5778.7814489861385,
+          "bb_high": 6536.518551013861,
+          "vol_ratio": 0.8853963751259836,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [],
+        "sr": {
+          "support": 6100.5,
+          "resistance": 6441.5,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 6398.33,
+          "pivot_r1": 6496.67,
+          "pivot_s1": 6326.67
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 5.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "Price near resistance \u20b96441.50 \u2014 may struggle to break above",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 68.0,
+        "bucket_score": 94.4,
+        "levels": {
+          "entry": 6425.0,
+          "sl": 6101.74,
+          "target": 7143.36,
+          "support": 6100.5,
+          "resistance": 6441.5,
+          "expected_profit_pct": 11.18,
+          "risk_pct": 5.03,
+          "rr": 2.22,
+          "est_hold_days": 7,
+          "hold_hint": "~7 trading days (max 15)",
+          "buy_window": "Stagger: 50% now, 50% on pullback toward support",
+          "forecast_1d": [
+            6245.41,
+            6604.59
+          ],
+          "forecast_3d": [
+            6119.7,
+            6730.3
+          ],
+          "forecast_5d": [
+            6029.9,
+            6820.1
+          ]
+        }
+      },
+      {
+        "symbol": "ZYDUSLIFE.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 1230.0,
+        "tech": {
+          "price": 1230.0,
+          "chg_1d_pct": 2.0746887966804906,
+          "chg_5d_pct": 2.5854879065888348,
+          "chg_1m_pct": 2.67968736386317,
+          "chg_3m_pct": 6.56732386370007,
+          "ema20": 1198.5415276871763,
+          "ema50": 1182.795396574938,
+          "ema200": 1148.8936525375125,
+          "rsi14": 58.92022397262333,
+          "macd": 7.323756322349027,
+          "macd_sig": 6.436795385390401,
+          "macd_hist": 0.8869609369586255,
+          "atr14": 31.836071222043177,
+          "atr_pct": 2.5882984733368435,
+          "bb_low": 1166.7515698373231,
+          "bb_high": 1232.1184374868958,
+          "vol_ratio": 1.7097508945884035,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [],
+        "sr": {
+          "support": 1181.1,
+          "resistance": 1232.1,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 1211.93,
+          "pivot_r1": 1227.97,
+          "pivot_s1": 1188.97
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 6.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "Trading volume is 1.7\u00d7 the usual \u2014 strong interest",
+            "Price near resistance \u20b91232.10 \u2014 may struggle to break above",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 68.0,
+        "bucket_score": 93.8,
+        "levels": {
+          "entry": 1230.0,
+          "sl": 1175.19,
+          "target": 1357.34,
+          "support": 1181.1,
+          "resistance": 1232.1,
+          "expected_profit_pct": 10.35,
+          "risk_pct": 4.46,
+          "rr": 2.32,
+          "est_hold_days": 7,
+          "hold_hint": "~7 trading days (max 15)",
+          "buy_window": "Stagger: 50% now, 50% on pullback toward support",
+          "forecast_1d": [
+            1198.16,
+            1261.84
+          ],
+          "forecast_3d": [
+            1175.88,
+            1284.12
+          ],
+          "forecast_5d": [
+            1159.96,
+            1300.04
+          ]
+        }
+      },
+      {
+        "symbol": "JSWSTEEL.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 1358.5999755859375,
+        "tech": {
+          "price": 1358.5999755859375,
+          "chg_1d_pct": 0.3916298357043546,
+          "chg_5d_pct": 2.7296767928875143,
+          "chg_1m_pct": 0.11052980819281633,
+          "chg_3m_pct": 4.027563214849739,
+          "ema20": 1325.025543573377,
+          "ema50": 1302.2063347665003,
+          "ema200": 1276.6452413891989,
+          "rsi14": 61.818310544472595,
+          "macd": 13.715092579177508,
+          "macd_sig": 13.304167683332354,
+          "macd_hist": 0.4109248958451541,
+          "atr14": 27.976756268292622,
+          "atr_pct": 2.059234268440701,
+          "bb_low": 1295.0181757229188,
+          "bb_high": 1366.711841366925,
+          "vol_ratio": 1.086416784902003,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [],
+        "sr": {
+          "support": 1293.2,
+          "resistance": 1366.7,
+          "support_strength": 1,
+          "resistance_strength": 2,
+          "pivot_p": 1349.67,
+          "pivot_r1": 1358.63,
+          "pivot_s1": 1344.33
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 5.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "Price near resistance \u20b91366.70 \u2014 may struggle to break above",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 65.8,
+        "bucket_score": 92.6,
+        "levels": {
+          "entry": 1358.6,
+          "sl": 1308.24,
+          "target": 1470.51,
+          "support": 1293.2,
+          "resistance": 1366.7,
+          "expected_profit_pct": 8.24,
+          "risk_pct": 3.71,
+          "rr": 2.22,
+          "est_hold_days": 7,
+          "hold_hint": "~7 trading days (max 15)",
+          "buy_window": "Stagger: 50% now, 50% on pullback toward support",
+          "forecast_1d": [
+            1330.62,
+            1386.58
+          ],
+          "forecast_3d": [
+            1311.04,
+            1406.16
+          ],
+          "forecast_5d": [
+            1297.05,
+            1420.15
+          ]
+        }
+      }
+    ],
+    "holding": [
+      {
+        "symbol": "HAL.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 5438.0,
+        "tech": {
+          "price": 5438.0,
+          "chg_1d_pct": -1.2170753860127115,
+          "chg_5d_pct": -0.4029304029304015,
+          "chg_1m_pct": 9.196787148594376,
+          "chg_3m_pct": 13.76569037656903,
+          "ema20": 5184.262642696587,
+          "ema50": 5001.711520108368,
+          "ema200": 4764.161903986856,
+          "rsi14": 68.64491653927132,
+          "macd": 168.4276919870681,
+          "macd_sig": 120.20575257529123,
+          "macd_hist": 48.22193941177687,
+          "atr14": 131.0476619383794,
+          "atr_pct": 2.409850348260011,
+          "bb_low": 4450.328086484252,
+          "bb_high": 5701.271913515749,
+          "vol_ratio": 0.5197390379181087,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 100.0,
+          "matched": 3,
+          "pos": 1,
+          "neg": 0,
+          "categories": {
+            "earnings": {
+              "pos": 1,
+              "neg": 0,
+              "score": 100.0
+            }
+          },
+          "samples": [
+            "Can Nvidia overcome mounting challenges to its AI growth story?",
+            "SpiceJet at a grinding halt! From No. 2 to zero takeoffs, what went wrong?",
+            "India's critical minerals mission gets a $5 billion push; World Bank's Shalabh Tandon explains"
+          ]
+        },
+        "patterns": [],
+        "sr": {
+          "support": 4644.1,
+          "resistance": 5709.9,
+          "support_strength": 2,
+          "resistance_strength": 0,
+          "pivot_p": 5490.5,
+          "pivot_r1": 5588.0,
+          "pivot_s1": 5407.5
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 5.75,
+          "macro_bias": 2,
+          "senti_bias": 0.75,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Trading volume low \u2014 weak conviction",
+            "Positive earnings news (+1/-0)",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 75.5,
+        "bucket_score": 63.0,
+        "levels": {
+          "entry": 5438.0,
+          "sl": 4894.2,
+          "target": 6797.5,
+          "support": 4644.1,
+          "resistance": 5709.9,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 10.0,
+          "rr": 2.5,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            5306.95,
+            5569.05
+          ],
+          "forecast_3d": [
+            5215.22,
+            5660.78
+          ],
+          "forecast_5d": [
+            5149.7,
+            5726.3
+          ]
+        }
+      },
+      {
+        "symbol": "ITC.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 300.5,
+        "tech": {
+          "price": 300.5,
+          "chg_1d_pct": -0.4307448129721392,
+          "chg_5d_pct": -0.9884678747940745,
+          "chg_1m_pct": 6.127496548652078,
+          "chg_3m_pct": 12.842663828291112,
+          "ema20": 297.3987042604319,
+          "ema50": 286.00996553624094,
+          "ema200": 278.26666550409226,
+          "rsi14": 57.640806746562,
+          "macd": 7.016425643515561,
+          "macd_sig": 8.411445409004784,
+          "macd_hist": -1.3950197654892236,
+          "atr14": 5.99239184615464,
+          "atr_pct": 1.9941403814158536,
+          "bb_low": 283.92974701233874,
+          "bb_high": 315.20525054625506,
+          "vol_ratio": 0.5427727550294628,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 100.0,
+          "matched": 1,
+          "pos": 1,
+          "neg": 0,
+          "categories": {
+            "corp_action": {
+              "pos": 1,
+              "neg": 0,
+              "score": 100.0
+            }
+          },
+          "samples": [
+            "Razorpay announces #39;UPI Switch#39; in partnership with Airtel Payments Bank"
+          ]
+        },
+        "patterns": [
+          "Evening Star (bearish reversal)"
+        ],
+        "sr": {
+          "support": 297.9,
+          "resistance": 313.05,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 303.42,
+          "pivot_r1": 305.03,
+          "pivot_s1": 300.18
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 4.6,
+          "macro_bias": 2,
+          "senti_bias": 0.6,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum fading (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "Trading volume low \u2014 weak conviction",
+            "Candle pattern suggests sellers in control",
+            "Price near support \u20b9297.90 \u2014 good risk:reward if it holds"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 71.0,
+        "bucket_score": 61.0,
+        "levels": {
+          "entry": 300.5,
+          "sl": 296.41,
+          "target": 375.62,
+          "support": 297.9,
+          "resistance": 313.05,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 1.36,
+          "rr": 18.37,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            294.51,
+            306.49
+          ],
+          "forecast_3d": [
+            290.31,
+            310.69
+          ],
+          "forecast_5d": [
+            287.32,
+            313.68
+          ]
+        }
+      },
+      {
+        "symbol": "TCS.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 2693.0,
+        "tech": {
+          "price": 2693.0,
+          "chg_1d_pct": 0.9710885004469816,
+          "chg_5d_pct": 6.767630649302925,
+          "chg_1m_pct": 7.784670802481486,
+          "chg_3m_pct": 14.693356047700167,
+          "ema20": 2542.158135942651,
+          "ema50": 2444.5179736031955,
+          "ema200": 2299.5174676804318,
+          "rsi14": 65.81939629619139,
+          "macd": 65.04553670670794,
+          "macd_sig": 51.635491621154,
+          "macd_hist": 13.410045085553932,
+          "atr14": 79.71423932149443,
+          "atr_pct": 2.9600534467691952,
+          "bb_low": 2292.2071830586433,
+          "bb_high": 2731.8328560038567,
+          "vol_ratio": 1.4401242597981805,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [
+          "Shooting Star (bearish reversal)"
+        ],
+        "sr": {
+          "support": 2486.0,
+          "resistance": 2827.65,
+          "support_strength": 1,
+          "resistance_strength": 0,
+          "pivot_p": 2659.63,
+          "pivot_r1": 2710.27,
+          "pivot_s1": 2616.47
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 5.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Trading volume is 1.4\u00d7 the usual \u2014 strong interest",
+            "Candle pattern suggests sellers in control",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 70.2,
+        "bucket_score": 59.0,
+        "levels": {
+          "entry": 2693.0,
+          "sl": 2473.57,
+          "target": 3366.25,
+          "support": 2486.0,
+          "resistance": 2827.65,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 8.15,
+          "rr": 3.07,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            2613.29,
+            2772.71
+          ],
+          "forecast_3d": [
+            2557.49,
+            2828.51
+          ],
+          "forecast_5d": [
+            2517.63,
+            2868.37
+          ]
+        }
+      },
+      {
+        "symbol": "TECHM.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 962.25,
+        "tech": {
+          "price": 962.25,
+          "chg_1d_pct": 0.3964721941229321,
+          "chg_5d_pct": 6.1500275785990155,
+          "chg_1m_pct": 5.106499180775526,
+          "chg_3m_pct": 18.57670979667283,
+          "ema20": 914.6309410946628,
+          "ema50": 877.4556612173382,
+          "ema200": 808.0968250093006,
+          "rsi14": 63.852271679494926,
+          "macd": 21.703043817714615,
+          "macd_sig": 17.753837773438637,
+          "macd_hist": 3.9492060442759787,
+          "atr14": 29.588246381988156,
+          "atr_pct": 3.074902196101653,
+          "bb_low": 844.7073448310464,
+          "bb_high": 969.3726539482504,
+          "vol_ratio": 1.6922543373903434,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [],
+        "sr": {
+          "support": 886.5,
+          "resistance": 1010.36,
+          "support_strength": 1,
+          "resistance_strength": 0,
+          "pivot_p": 947.4,
+          "pivot_r1": 971.0,
+          "pivot_s1": 934.85
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 7.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "Trading volume is 1.7\u00d7 the usual \u2014 strong interest",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 70.2,
+        "bucket_score": 59.0,
+        "levels": {
+          "entry": 962.25,
+          "sl": 882.07,
+          "target": 1202.81,
+          "support": 886.5,
+          "resistance": 1010.36,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 8.33,
+          "rr": 3.0,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            932.66,
+            991.84
+          ],
+          "forecast_3d": [
+            911.95,
+            1012.55
+          ],
+          "forecast_5d": [
+            897.16,
+            1027.34
+          ]
+        }
+      },
+      {
+        "symbol": "NAUKRI.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 1300.0,
+        "tech": {
+          "price": 1300.0,
+          "chg_1d_pct": 6.784949394566753,
+          "chg_5d_pct": 9.289617486338809,
+          "chg_1m_pct": 9.069550580727558,
+          "chg_3m_pct": -3.2522105201956086,
+          "ema20": 1211.8912698312422,
+          "ema50": 1212.7745834979141,
+          "ema200": 1203.76071554517,
+          "rsi14": 66.16271600196056,
+          "macd": 9.907227853184622,
+          "macd_sig": 0.4077472603636054,
+          "macd_hist": 9.499480592821017,
+          "atr14": 39.037289493710176,
+          "atr_pct": 3.0028684225930906,
+          "bb_low": 1135.5601921808607,
+          "bb_high": 1264.9198004949208,
+          "vol_ratio": 3.116771780323737,
+          "trend_up": true
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [
+          "Bullish Engulfing"
+        ],
+        "sr": {
+          "support": 1242.8,
+          "resistance": 1322.7,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 1219.33,
+          "pivot_r1": 1231.07,
+          "pivot_s1": 1205.67
+        },
+        "predict": {
+          "direction": "UP",
+          "confidence": 95,
+          "score": 7.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is above its 50- & 200-day averages (uptrend)",
+            "Momentum turning positive (MACD)",
+            "Trading volume is 3.1\u00d7 the usual \u2014 strong interest",
+            "Candle pattern suggests buyers in control",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 70.2,
+        "bucket_score": 59.0,
+        "levels": {
+          "entry": 1300.0,
+          "sl": 1236.59,
+          "target": 1625.0,
+          "support": 1242.8,
+          "resistance": 1322.7,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 4.88,
+          "rr": 5.13,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            1260.96,
+            1339.04
+          ],
+          "forecast_3d": [
+            1233.64,
+            1366.36
+          ],
+          "forecast_5d": [
+            1214.12,
+            1385.88
+          ]
+        }
+      }
+    ],
+    "sell": [
+      {
+        "symbol": "SUZLON.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 34.52000045776367,
+        "tech": {
+          "price": 34.52000045776367,
+          "chg_1d_pct": -1.0321118099983373,
+          "chg_5d_pct": -3.1153538509009038,
+          "chg_1m_pct": -11.030924905814832,
+          "chg_3m_pct": -24.065109650311577,
+          "ema20": 36.18930384306638,
+          "ema50": 38.29337937630051,
+          "ema200": 45.23428574819413,
+          "rsi14": 32.57590145030137,
+          "macd": -0.9154566746980208,
+          "macd_sig": -0.814311406628946,
+          "macd_hist": -0.10114526806907487,
+          "atr14": 1.0243739748694092,
+          "atr_pct": 2.9674796097490312,
+          "bb_low": 33.98392066771884,
+          "bb_high": 38.94408035462002,
+          "vol_ratio": 0.9641742899959858,
+          "trend_up": false
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [
+          "Doji (indecision)"
+        ],
+        "sr": {
+          "support": 34.5,
+          "resistance": 37.41,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 34.89,
+          "pivot_r1": 35.28,
+          "pivot_s1": 34.49
+        },
+        "predict": {
+          "direction": "SIDEWAYS",
+          "confidence": 60,
+          "score": 1.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is below its 50-day average (weak trend)",
+            "Momentum fading (MACD)",
+            "Price near support \u20b934.50 \u2014 good risk:reward if it holds",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 45.5,
+        "bucket_score": 80.0,
+        "levels": {
+          "entry": 34.52,
+          "sl": 34.33,
+          "target": 43.15,
+          "support": 34.5,
+          "resistance": 37.41,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 0.56,
+          "rr": 44.83,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            33.5,
+            35.54
+          ],
+          "forecast_3d": [
+            32.78,
+            36.26
+          ],
+          "forecast_5d": [
+            32.27,
+            36.77
+          ]
+        }
+      },
+      {
+        "symbol": "TATASTEEL.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 163.75,
+        "tech": {
+          "price": 163.75,
+          "chg_1d_pct": -1.1171534029770447,
+          "chg_5d_pct": 1.4560137499279202,
+          "chg_1m_pct": -12.10413455843743,
+          "chg_3m_pct": -10.932828629985703,
+          "ema20": 168.16225794307977,
+          "ema50": 173.81602189174788,
+          "ema200": 182.8496828836108,
+          "rsi14": 40.54042674143017,
+          "macd": -4.152050906543536,
+          "macd_sig": -3.74342973832424,
+          "macd_hist": -0.4086211682192964,
+          "atr14": 4.4404266421941125,
+          "atr_pct": 2.7117109265307557,
+          "bb_low": 149.77286089095946,
+          "bb_high": 192.258137339021,
+          "vol_ratio": 0.5382968992702397,
+          "trend_up": false
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [],
+        "sr": {
+          "support": 163.41,
+          "resistance": 172.45,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 164.64,
+          "pivot_r1": 167.26,
+          "pivot_s1": 162.97
+        },
+        "predict": {
+          "direction": "SIDEWAYS",
+          "confidence": 60,
+          "score": 1.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is below its 50-day average (weak trend)",
+            "Momentum fading (MACD)",
+            "Trading volume low \u2014 weak conviction",
+            "Price near support \u20b9163.41 \u2014 good risk:reward if it holds",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 50.0,
+        "bucket_score": 80.0,
+        "levels": {
+          "entry": 163.75,
+          "sl": 162.59,
+          "target": 204.69,
+          "support": 163.41,
+          "resistance": 172.45,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 0.71,
+          "rr": 35.38,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            159.31,
+            168.19
+          ],
+          "forecast_3d": [
+            156.2,
+            171.3
+          ],
+          "forecast_5d": [
+            153.98,
+            173.52
+          ]
+        }
+      },
+      {
+        "symbol": "ADANIGREEN.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 1186.0,
+        "tech": {
+          "price": 1186.0,
+          "chg_1d_pct": -2.0239570425444,
+          "chg_5d_pct": -2.786885245901638,
+          "chg_1m_pct": -16.719330079896444,
+          "chg_3m_pct": -8.487654320987659,
+          "ema20": 1284.1037969505658,
+          "ema50": 1312.8387877382856,
+          "ema200": 1366.3777756463915,
+          "rsi14": 31.344489491623705,
+          "macd": -40.54816633085761,
+          "macd_sig": -20.055326390719273,
+          "macd_hist": -20.49283994013834,
+          "atr14": 42.50310453079312,
+          "atr_pct": 3.583735626542421,
+          "bb_low": 1134.4123514963132,
+          "bb_high": 1515.0876485036868,
+          "vol_ratio": 0.733675349289215,
+          "trend_up": false
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [],
+        "sr": {
+          "support": 1171.0,
+          "resistance": 1324.9,
+          "support_strength": 1,
+          "resistance_strength": 1,
+          "pivot_p": 1204.17,
+          "pivot_r1": 1224.73,
+          "pivot_s1": 1189.93
+        },
+        "predict": {
+          "direction": "SIDEWAYS",
+          "confidence": 50,
+          "score": 0.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is below its 50-day average (weak trend)",
+            "Momentum fading (MACD)",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 45.5,
+        "bucket_score": 80.0,
+        "levels": {
+          "entry": 1186.0,
+          "sl": 1165.14,
+          "target": 1482.5,
+          "support": 1171.0,
+          "resistance": 1324.9,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 1.76,
+          "rr": 14.22,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            1143.5,
+            1228.5
+          ],
+          "forecast_3d": [
+            1113.74,
+            1258.26
+          ],
+          "forecast_5d": [
+            1092.49,
+            1279.51
+          ]
+        }
+      },
+      {
+        "symbol": "IRFC.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 79.5999984741211,
+        "tech": {
+          "price": 79.5999984741211,
+          "chg_1d_pct": -0.4377717166739514,
+          "chg_5d_pct": -0.7976064390418092,
+          "chg_1m_pct": -1.0319555239405753,
+          "chg_3m_pct": -3.4917613549907744,
+          "ema20": 80.70382155329348,
+          "ema50": 80.75148998586032,
+          "ema200": 84.54904774257115,
+          "rsi14": 46.12106483988175,
+          "macd": 0.012478173846844243,
+          "macd_sig": 0.4477267375329117,
+          "macd_hist": -0.43524856368606746,
+          "atr14": 2.0740646691624955,
+          "atr_pct": 2.6056089308051917,
+          "bb_low": 77.97042101045209,
+          "bb_high": 85.98357908110064,
+          "vol_ratio": 0.5540285128592077,
+          "trend_up": false
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [
+          "Doji (indecision)"
+        ],
+        "sr": {
+          "support": 78.75,
+          "resistance": 81.1,
+          "support_strength": 1,
+          "resistance_strength": 2,
+          "pivot_p": 80.1,
+          "pivot_r1": 80.7,
+          "pivot_s1": 79.35
+        },
+        "predict": {
+          "direction": "SIDEWAYS",
+          "confidence": 60,
+          "score": 1.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is below its 50-day average (weak trend)",
+            "Momentum fading (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "Trading volume low \u2014 weak conviction",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 54.5,
+        "bucket_score": 70.0,
+        "levels": {
+          "entry": 79.6,
+          "sl": 78.36,
+          "target": 99.5,
+          "support": 78.75,
+          "resistance": 81.1,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 1.56,
+          "rr": 16.0,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            77.53,
+            81.67
+          ],
+          "forecast_3d": [
+            76.07,
+            83.13
+          ],
+          "forecast_5d": [
+            75.04,
+            84.16
+          ]
+        }
+      },
+      {
+        "symbol": "POWERGRID.NS",
+        "name": "\u2014",
+        "sector": "\u2014",
+        "price": 269.0,
+        "tech": {
+          "price": 269.0,
+          "chg_1d_pct": 2.4371644126929493,
+          "chg_5d_pct": 1.1278195488721776,
+          "chg_1m_pct": 3.501349102432094,
+          "chg_3m_pct": 0.8245923192239379,
+          "ema20": 264.8259585622041,
+          "ema50": 263.2557244405315,
+          "ema200": 270.14285762726314,
+          "rsi14": 54.99469992386714,
+          "macd": 1.848832640910473,
+          "macd_sig": 2.243782456701881,
+          "macd_hist": -0.3949498157914082,
+          "atr14": 6.596428429581115,
+          "atr_pct": 2.4522038771677006,
+          "bb_low": 254.69002914291974,
+          "bb_high": 275.40497512954124,
+          "vol_ratio": 1.1878317952581465,
+          "trend_up": false
+        },
+        "fund": {
+          "score": 50.0,
+          "details": {},
+          "pe": null,
+          "pb": null,
+          "roe": null,
+          "de": null,
+          "mcap": null,
+          "sector": "\u2014",
+          "name": "\u2014"
+        },
+        "senti": {
+          "score": 50.0,
+          "matched": 0,
+          "pos": 0,
+          "neg": 0,
+          "categories": {},
+          "samples": []
+        },
+        "patterns": [
+          "Strong Bullish candle"
+        ],
+        "sr": {
+          "support": 262.8,
+          "resistance": 270.2,
+          "support_strength": 1,
+          "resistance_strength": 2,
+          "pivot_p": 263.55,
+          "pivot_r1": 264.5,
+          "pivot_s1": 261.65
+        },
+        "predict": {
+          "direction": "SIDEWAYS",
+          "confidence": 60,
+          "score": 1.0,
+          "macro_bias": 2,
+          "senti_bias": 0.0,
+          "reasons": [
+            "Price is below its 50-day average (weak trend)",
+            "Momentum fading (MACD)",
+            "Momentum healthy (RSI in strong zone)",
+            "Candle pattern suggests buyers in control",
+            "Price near resistance \u20b9270.20 \u2014 may struggle to break above",
+            "FII bought \u20b93,412cr \u2014 strong institutional buying"
+          ]
+        },
+        "filings": [],
+        "option_chain": {},
+        "composite": 54.5,
+        "bucket_score": 70.0,
+        "levels": {
+          "entry": 269.0,
+          "sl": 261.49,
+          "target": 336.25,
+          "support": 262.8,
+          "resistance": 270.2,
+          "expected_profit_pct": 25.0,
+          "risk_pct": 2.79,
+          "rr": 8.95,
+          "est_hold_days": 252,
+          "hold_hint": "6\u201312 months+ ; review quarterly",
+          "buy_window": "Accumulate on any 3\u20135% dip; SIP-style monthly adds",
+          "forecast_1d": [
+            262.4,
+            275.6
+          ],
+          "forecast_3d": [
+            257.79,
+            280.21
+          ],
+          "forecast_5d": [
+            254.49,
+            283.51
+          ]
+        }
+      }
+    ]
+  },
+  "mfs": [
+    {
+      "code": "125354",
+      "name": "Axis Small Cap Fund - Direct Plan - Growth Option",
+      "cat": "Equity Schemes - Small Cap Fund",
+      "nav": 139.92,
+      "r_1m": 5.78,
+      "r_3m": 1.45,
+      "r_1y": 14.3,
+      "r_3y": 50.45,
+      "score": 8.74
+    },
+    {
+      "code": "120503",
+      "name": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
+      "cat": "Equity Schemes - ELSS- Tax Saver Fund",
+      "nav": 119.5222,
+      "r_1m": 5.99,
+      "r_3m": 6.85,
+      "r_1y": 7.89,
+      "r_3y": 44.46,
+      "score": 7.2
+    },
+    {
+      "code": "120465",
+      "name": "Axis Large Cap Fund - Direct Plan - Growth Option",
+      "cat": "Equity Schemes - Large Cap Fund",
+      "nav": 75.81,
+      "r_1m": 5.75,
+      "r_3m": 8.67,
+      "r_1y": 6.04,
+      "r_3y": 41.83,
+      "score": 6.77
+    },
+    {
+      "code": "118560",
+      "name": "Franklin India Ultra Short Bond Fund - Super Institutional Plan - Direct - Growth",
+      "cat": "Debt Scheme - Ultra Short Duration Fund",
+      "nav": 34.2355,
+      "r_1m": 0.58,
+      "r_3m": 1.28,
+      "r_1y": 11.09,
+      "r_3y": 27.04,
+      "score": 6.04
+    },
+    {
+      "code": "119598",
+      "name": "SBI Large Cap Fund - Direct Plan - Growth",
+      "cat": "Equity Scheme - Large Cap Fund",
+      "nav": 110.7645,
+      "r_1m": 5.31,
+      "r_3m": 7.19,
+      "r_1y": 4.26,
+      "r_3y": 40.42,
+      "score": 5.35
+    }
+  ],
+  "watchlist": [
+    "TATAPOWER.NS",
+    "IRFC.NS",
+    "SUZLON.NS",
+    "IREDA.NS",
+    "BHEL.NS",
+    "KPITTECH.NS",
+    "POLYCAB.NS",
+    "PERSISTENT.NS",
+    "ITC.NS",
+    "POWERGRID.NS",
+    "COALINDIA.NS"
+  ],
+  "macro": {
+    "regime": "neutral",
+    "bias": 2,
+    "geo": {
+      "level": 55.6,
+      "risk_off_hits": 20,
+      "risk_on_hits": 16,
+      "off_samples": [
+        "Stellantis India to hike vehicle prices by up to Rs 17,000 from April 30",
+        "Subramanian Swamy seeks ban on import of cement from Pakistan",
+        "BAT sees profit growth at lower end of target as taxes, inflation bite",
+        "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike"
+      ],
+      "on_samples": [
+        "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+        "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+        "Steel stocks rally as govt extends MIP on 66 steel products",
+        "What's driving Microsoft's latest stock market rally?"
+      ]
+    },
+    "snapshot": {
+      "SPY": {
+        "last": 722.98,
+        "chg_pct": -0.19
+      },
+      "QQQ": {
+        "last": 650.47,
+        "chg_pct": 0.11
+      },
+      "DJI": {
+        "last": 50660.46,
+        "chg_pct": -0.15
+      },
+      "VIX": {
+        "last": 21.53,
+        "chg_pct": -1.37
+      },
+      "OIL": {
+        "last": 82.35,
+        "chg_pct": 0.07
+      },
+      "DXY": {
+        "last": 104.73,
+        "chg_pct": -0.01
+      },
+      "GOLD": {
+        "last": 3807.3,
+        "chg_pct": 0.27
+      },
+      "INR": {
+        "last": 92.43,
+        "chg_pct": -0.32
+      },
+      "NIFTY": {
+        "last": 25963.35,
+        "chg_pct": 0.11
+      },
+      "NIFTY_NEXT50": {
+        "last": 73678.75,
+        "chg_pct": -0.13
+      },
+      "NIFTY100": {
+        "last": 26831.7,
+        "chg_pct": 0.07
+      },
+      "NIFTY200": {
+        "last": 14698.65,
+        "chg_pct": 0.03
+      },
+      "NIFTY500": {
+        "last": 24307.75,
+        "chg_pct": 0.08
+      },
+      "NIFTY_MIDCAP": {
+        "last": 62836.65,
+        "chg_pct": 0.0
+      },
+      "NIFTY_SMALLCAP": {
+        "last": 20100.3,
+        "chg_pct": 0.0
+      },
+      "BANKNIFTY": {
+        "last": 64295.95,
+        "chg_pct": 0.22
+      },
+      "FINNIFTY": {
+        "last": 28776.95,
+        "chg_pct": 0.01
+      },
+      "NIFTY_IT": {
+        "last": 35143.75,
+        "chg_pct": 1.41
+      },
+      "NIFTY_AUTO": {
+        "last": 28259.0,
+        "chg_pct": -0.51
+      },
+      "NIFTY_PHARMA": {
+        "last": 30392.1,
+        "chg_pct": 0.29
+      },
+      "NIFTY_FMCG": {
+        "last": 49261.8,
+        "chg_pct": -0.83
+      },
+      "NIFTY_ENERGY": {
+        "last": 36945.0,
+        "chg_pct": -0.6
+      },
+      "NIFTY_METAL": {
+        "last": 11938.5,
+        "chg_pct": -0.51
+      },
+      "NIFTY_REALTY": {
+        "last": 942.05,
+        "chg_pct": -1.25
+      },
+      "NIFTY_PSU_BANK": {
+        "last": 9798.65,
+        "chg_pct": 1.36
+      },
+      "INDIA_VIX": {
+        "last": 14.43,
+        "chg_pct": 0.02
+      },
+      "SENSEX": {
+        "last": 84492.79,
+        "chg_pct": 0.1
+      },
+      "BSE500": {
+        "last": 38020.9,
+        "chg_pct": 0.04
+      },
+      "regime": "neutral"
+    }
+  },
+  "market_forecast": {
+    "direction": "UP",
+    "confidence": 95,
+    "band_pct": [
+      -1.0,
+      3.75
+    ],
+    "reasons": [
+      "Breadth 33/104 advancing (32%), 50% trending up.",
+      "10 per-stock predictions avg 92% confidence, net direction score +2.78.",
+      "Macro regime NEUTRAL, bias +2.",
+      "Nifty opening expectation: FLAT OPEN."
+    ],
+    "components": {
+      "breadth_vote": 1.17,
+      "pred_vote": 2.78,
+      "macro_vote": 1.2,
+      "total_score": 5.14,
+      "median_atr": 2.5,
+      "advancing": 33,
+      "declining": 55,
+      "trending_up": 52,
+      "universe": 104
+    }
+  },
+  "self_review": {
+    "updated_at": null,
+    "window_runs": null,
+    "overall_accuracy": null,
+    "picks_scored": 0,
+    "picks_won": 0,
+    "n_features": 0,
+    "best_features": [],
+    "worst_features": [],
+    "calibration": {}
+  }
+}
