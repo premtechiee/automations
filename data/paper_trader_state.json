@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "open_trades": [
     {
       "symbol": "ITC.NS",
@@ -18,7 +18,9 @@
       "peak_price": 305.65,
       "initial_sl": 292.35,
       "trail_active": false
-    },
+    }
+  ],
+  "closed_today": [
     {
       "symbol": "HCLTECH.NS",
       "bucket": "swing",
@@ -29,22 +31,21 @@
       "target": 1676.46,
       "order_id": null,
       "opened_at": "2026-12-16 09:22:04",
-      "status": "OPEN",
-      "closed_at": null,
-      "exit_price": null,
-      "realised_pnl": 0.0,
+      "status": "CLOSED_SL",
+      "closed_at": "2026-12-24 16:30:51",
+      "exit_price": 1394.0,
+      "realised_pnl": -526.34,
       "peak_price": 1497.1,
       "initial_sl": 1406.24,
       "trail_active": false
     }
   ],
-  "closed_today": [],
-  "realised_pnl": 0.0,
+  "realised_pnl": -526.34,
   "halted": false,
   "halted_reason": "",
-  "cumulative_pnl": -4990.27,
+  "cumulative_pnl": -5516.61,
   "cumulative_wins": 235,
-  "cumulative_losses": 319,
+  "cumulative_losses": 320,
   "history": [
     {
       "symbol": "DRREDDY.NS",
