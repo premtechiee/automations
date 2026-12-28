@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "open_trades": [
     {
       "symbol": "ITC.NS",
@@ -20,51 +20,14 @@
       "trail_active": false
     }
   ],
-  "closed_today": [
-    {
-      "symbol": "HCLTECH.NS",
-      "bucket": "swing",
-      "side": "BUY",
-      "qty": 5,
-      "entry_price": 1497.1,
-      "sl": 1406.24,
-      "target": 1676.46,
-      "order_id": null,
-      "opened_at": "2026-12-16 09:22:04",
-      "status": "CLOSED_SL",
-      "closed_at": "2026-12-24 16:30:51",
-      "exit_price": 1394.0,
-      "realised_pnl": -526.34,
-      "peak_price": 1497.1,
-      "initial_sl": 1406.24,
-      "trail_active": false
-    }
-  ],
-  "realised_pnl": -526.34,
+  "closed_today": [],
+  "realised_pnl": 0.0,
   "halted": false,
   "halted_reason": "",
   "cumulative_pnl": -5516.61,
   "cumulative_wins": 235,
   "cumulative_losses": 320,
   "history": [
-    {
-      "symbol": "DRREDDY.NS",
-      "bucket": "swing",
-      "side": "BUY",
-      "qty": 6,
-      "entry_price": 1308.0,
-      "sl": 1327.59,
-      "target": 1454.37,
-      "order_id": null,
-      "opened_at": "2026-05-07 12:00:07",
-      "status": "CLOSED_SL",
-      "closed_at": "2026-05-19 13:05:29",
-      "exit_price": 1324.7,
-      "realised_pnl": 88.35,
-      "peak_price": 1338.3,
-      "initial_sl": 1257.68,
-      "trail_active": true
-    },
     {
       "symbol": "INFY.NS",
       "bucket": "intraday",
@@ -9045,6 +9008,24 @@
       "realised_pnl": -11.3,
       "peak_price": 5538.0,
       "initial_sl": 5415.63,
+      "trail_active": false
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "bucket": "swing",
+      "side": "BUY",
+      "qty": 5,
+      "entry_price": 1497.1,
+      "sl": 1406.24,
+      "target": 1676.46,
+      "order_id": null,
+      "opened_at": "2026-12-16 09:22:04",
+      "status": "CLOSED_SL",
+      "closed_at": "2026-12-24 16:30:51",
+      "exit_price": 1394.0,
+      "realised_pnl": -526.34,
+      "peak_price": 1497.1,
+      "initial_sl": 1406.24,
       "trail_active": false
     }
   ]
